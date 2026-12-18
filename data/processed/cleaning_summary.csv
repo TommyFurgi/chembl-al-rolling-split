@@ -1,0 +1,9 @@
+krok,n,usuniete_w_kroku
+00_surowe,26600,0
+01_wybrane_targety,26600,0
+02_IC50,26600,0
+03_relacja_rownosc,19719,6881
+04_jednostki_nM,19646,73
+05_kompletne_smiles_wartosc_rok,19587,59
+06_IC50_dodatnie,19587,0
+07_dedup_Smiles_DocumentYear,12616,6971
