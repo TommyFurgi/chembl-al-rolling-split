@@ -1,5 +1,5 @@
-strategia,rmse_koncowe,rho_koncowe,rho_sd,pole_pod_krzywa,pct_sufitu
-losowa,1.069,0.551,0.026,0.534,99.831
-niepewnosc,1.093,0.528,0.013,0.491,95.714
-zachlanna,1.176,0.471,0.022,0.479,85.454
+strategy,rmse_final,rho_final,rho_sd,area_under_curve,pct_ceiling
+random,1.069,0.551,0.026,0.534,99.831
+uncertainty,1.093,0.528,0.013,0.491,95.714
+greedy,1.176,0.471,0.022,0.479,85.454
 ucb,1.268,0.457,0.031,0.475,82.904
