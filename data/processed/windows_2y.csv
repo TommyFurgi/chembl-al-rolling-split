@@ -1,4 +1,4 @@
-Target ChEMBL ID,okno,year_start,year_end,n_samples,mean_pIC50,median_pIC50
+Target ChEMBL ID,window,year_start,year_end,n_samples,mean_pIC50,median_pIC50
 CHEMBL203,1989-1990,1989,1990,61,3.829,3.488
 CHEMBL203,1991-1992,1991,1992,148,5.244,5.398
 CHEMBL203,1993-1994,1993,1994,193,5.23,5.155
